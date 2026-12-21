@@ -15,6 +15,9 @@ tkachov@github:~$ contact --email
 
 tkachov@github:~$ contact --linkedin
 <a href="https://www.linkedin.com/in/dima-tkachov">linkedin.com/in/dima-tkachov</a>
+
+tkachov@github:~$ cat cv
+<a href="https://tkachovdmitriy.github.io/">tkachovdmitriy.github.io</a> · <a href="https://tkachovdmitriy.github.io/uk.html">UA</a>
 </code></pre>
 
 ## About me
