@@ -1,14 +1,15 @@
   ### Hi, I'm Dima 👋
 
-  **Backend Engineer** / **DevOps**  · Wrocław, Poland
+  **Senior Software Engineer** · Wrocław, Poland
 
-  - 🔭 Working at **Codica** — backend lead, sole Node.js architect
+  - 🔭 Working at **Codica** — senior engineer, tech lead on client projects
+  - 📄 CV: [tkachovdmitriy.github.io](https://tkachovdmitriy.github.io/) · [UA](https://tkachovdmitriy.github.io/uk.html)
   - 🦀 Learning **Rust** for fun — slowly but surely
   - 🐧 **NixOS** daily driver & enthusiast — declarative everything
   - ☁️ Tinkering with **DevOps & infra** on the side
   - 📫 dtkachov.work@gmail.com
 
-  [<img alt="LinkedIn" width="20px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />](https://www.linkedin.com/in/dima-tkachov)
+  [<img alt="LinkedIn" width="20px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />](https://www.linkedin.com/in/dmytro-tkachov-b93416198)
 
   ---
 
